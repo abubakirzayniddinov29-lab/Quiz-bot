@@ -1,0 +1,12 @@
+[Unit]
+Description=CodeQuiz Telegram Bot
+After=network.target
+
+[Service]
+User=your_username
+WorkingDirectory=/path/to/quiz-bot
+ExecStart=/usr/bin/python3 /path/to/quiz-bot/bot.py
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
